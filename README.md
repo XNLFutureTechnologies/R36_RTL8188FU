@@ -1,4 +1,6 @@
-# NOTE: DON'T USE THIS FORK YET! I'm currently working on it, preparing it etc!
+# NOTE: DO NOT! Use on SystemR36 !!! ONLY intended for the ORIGINAL ArkOS on R36 units
+Also do note that I DO NOT offer support for this repo in ANY way and will no longer be working on it for
+ArkOS or similar!
 
 
 RTL8188FU driver for Linux kernel 4.15.x ~ 6.7.x (Linux Mint, Ubuntu or Debian Derivatives)
